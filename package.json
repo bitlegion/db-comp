@@ -1,0 +1,23 @@
+{
+  "name": "sqlcompare",
+  "version": "1.0.0",
+  "description": "A Node.js tool to compare database schemas and generate SQL patch scripts",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "compare": "node index.js compare",
+    "validate": "node index.js validate",
+    "test-mariadb": "node test-mariadb.js",
+    "test-constraints": "node test-constraints.js"
+  },
+  "keywords": ["database", "schema", "comparison", "sql", "migration"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "mysql2": "^3.6.0",
+    "pg": "^8.11.3",
+    "dotenv": "^16.3.1",
+    "commander": "^11.0.0",
+    "chalk": "^4.1.2"
+  }
+}
